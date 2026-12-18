@@ -21,6 +21,7 @@ from pipeline.query_agent import QueryAgent
 from pipeline.rules import RulesEngine, load_property_config
 from pipeline.runner import process_ticks
 from pipeline.summaries import build_hierarchical_summaries
+from pipeline.vision import PrecomputedPerceptionProvider, VisionPerceptionProvider
 from storage.db import Database
 from storage.index import FrameIndex
 
@@ -62,6 +63,18 @@ class InjectFrameRequest(BaseModel):
     docked: bool = False
 
 
+class InjectImageRequest(BaseModel):
+    ts: str = Field(min_length=1, max_length=64)
+    zone: str = Field(min_length=1, max_length=64)
+    image_b64: str = Field(min_length=8, max_length=2_500_000)
+    mime_type: str = Field(default="image/jpeg", pattern="^image/(jpeg|png|webp)$")
+    hint_text: str = Field(default="", max_length=300)
+    alt_m: float = Field(default=30.0, ge=0.0, le=500.0)
+    battery_pct: float = Field(default=85.0, ge=0.0, le=100.0)
+    gps_ok: bool = True
+    docked: bool = False
+
+
 class ChatRequest(BaseModel):
     question: str = Field(min_length=1, max_length=300)
 
@@ -83,6 +96,7 @@ def create_app(
 
     db = Database(resolved_db)
     perception = GeminiPerceptionProvider()
+    vision = VisionPerceptionProvider()
     memory = EntityMemory(db=db, property_tz=property_tz)
     rules = RulesEngine(db=db, property_cfg=property_cfg)
     index = FrameIndex(db=db, property_tz=property_tz)
@@ -181,6 +195,13 @@ def create_app(
     def replay_scenario(req: ReplayRequest) -> dict[str, Any]:
         return _run_scenario(req.scenario)
 
+    @app.post("/reset")
+    def reset_memory() -> dict[str, Any]:
+        with write_lock:
+            db.reset_all()
+            state["active_scenario"] = "clean_session"
+        return {"status": "reset", "active_scenario": state["active_scenario"], "stats": index.stats()}
+
     @app.post("/frames/inject")
     def inject_frame(req: InjectFrameRequest, request: Request) -> dict[str, Any]:
         client_ip = request.client.host if request.client else "unknown"
@@ -223,6 +244,64 @@ def create_app(
         return {
             "frame": frame_data,
             "provider_mode": frame_data.get("provider_mode", "deterministic_fallback"),
+            "alerts": alerts,
+            "stats": index.stats(),
+        }
+
+    @app.post("/frames/inject-image")
+    def inject_image_frame(req: InjectImageRequest, request: Request) -> dict[str, Any]:
+        client_ip = request.client.host if request.client else "unknown"
+        limiter.check(client_ip)
+
+        try:
+            analysis = vision.analyze_image(
+                image_b64=req.image_b64,
+                mime_type=req.mime_type,
+                ts=req.ts,
+                zone=req.zone,
+                hint_text=req.hint_text,
+            )
+        except ValueError as exc:
+            raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+        with write_lock:
+            if db.count_frames() >= MAX_FRAMES_IN_DB:
+                raise HTTPException(status_code=429, detail="Demo database frame cap reached; replay a scenario to reset.")
+            next_id = db.max_frame_id() + 1
+            zx, zy = _zone_center(req.zone)
+            tick = FrameTick(
+                frame_id=next_id,
+                ts=req.ts,
+                telemetry=Telemetry(
+                    zone=req.zone,
+                    x=zx,
+                    y=zy,
+                    alt_m=req.alt_m,
+                    battery_pct=req.battery_pct,
+                    gps_ok=req.gps_ok,
+                    docked=req.docked,
+                ),
+                frame_text=analysis.caption,
+            )
+            try:
+                process_ticks(
+                    [tick],
+                    db=db,
+                    perception=PrecomputedPerceptionProvider(analysis.result),
+                    property_tz=property_tz,
+                    memory=memory,
+                    rules=rules,
+                )
+            except ValueError as exc:
+                raise HTTPException(status_code=400, detail=str(exc)) from exc
+            build_hierarchical_summaries(db=db, property_tz=property_tz)
+            hydrated = index._fetch_frames_by_ids([next_id])
+            frame_data = hydrated[0] if hydrated else {"frame_id": next_id}
+            alerts = db.fetch_alerts()
+        return {
+            "frame": frame_data,
+            "provider_mode": analysis.result.provider_mode,
+            "vision_error": analysis.error_reason,
             "alerts": alerts,
             "stats": index.stats(),
         }

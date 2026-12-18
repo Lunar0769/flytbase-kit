@@ -35,14 +35,14 @@ class QueryAgent:
         index: FrameIndex,
         property_tz: str = "Asia/Kolkata",
         api_key: str | None = None,
-        model: str = "gemini-2.5-flash",
-        timeout_s: float = 6.0,
+        model: str | None = None,
+        timeout_s: float = 15.0,
     ) -> None:
         self.db = db
         self.index = index
         self.property_tz = property_tz
         self.api_key = os.environ.get("GEMINI_API_KEY", "").strip() if api_key is None else api_key.strip()
-        self.model = model
+        self.model = model or os.environ.get("GEMINI_MODEL", "gemini-3.1-flash-lite")
         self.timeout_s = timeout_s
 
     def answer(self, question: str) -> dict[str, Any]:

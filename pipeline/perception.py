@@ -231,9 +231,9 @@ class DeterministicPerceptionProvider(PerceptionProvider):
 class GeminiPerceptionProvider(PerceptionProvider):
     """Optional Gemini structured extractor with automatic deterministic fallback."""
 
-    def __init__(self, api_key: str | None = None, model: str = "gemini-2.5-flash", timeout_s: float = 6.0) -> None:
+    def __init__(self, api_key: str | None = None, model: str | None = None, timeout_s: float = 15.0) -> None:
         self.api_key = os.environ.get("GEMINI_API_KEY", "").strip() if api_key is None else api_key.strip()
-        self.model = model
+        self.model = model or os.environ.get("GEMINI_MODEL", "gemini-3.1-flash-lite")
         self.timeout_s = timeout_s
         self.fallback = DeterministicPerceptionProvider()
 
