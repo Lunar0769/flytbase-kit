@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: drone-security-analyst-agent
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: PROPERTY_TZ
+        value: Asia/Kolkata
+      - key: LLM_RATE_LIMIT
+        value: "20"
+      - key: GEMINI_API_KEY
+        sync: false

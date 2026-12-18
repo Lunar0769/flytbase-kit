@@ -1,0 +1,56 @@
+{
+  "property_name": "Northyard Logistics Compound",
+  "timezone": "Asia/Kolkata",
+  "business_hours": {
+    "start_hour": 8,
+    "end_hour": 19
+  },
+  "allowlisted_vehicles": [
+    {
+      "label": "Staff Sedan",
+      "type": "car",
+      "color": "silver",
+      "make": "Honda",
+      "model": "Civic"
+    },
+    {
+      "label": "Scheduled Delivery Van",
+      "type": "van",
+      "color": "white",
+      "make": "Mercedes",
+      "model": "Sprinter"
+    }
+  ],
+  "zones": {
+    "dock": {
+      "label": "Drone Dock",
+      "sensitivity": "low",
+      "polygon": [[45, 45], [55, 45], [55, 55], [45, 55]],
+      "aliases": ["dock", "charging pad", "drone dock"]
+    },
+    "main_gate": {
+      "label": "Main Gate",
+      "sensitivity": "high",
+      "polygon": [[5, 5], [25, 5], [25, 22], [5, 22]],
+      "aliases": ["main gate", "main_gate", "front gate", "gate"]
+    },
+    "garage": {
+      "label": "Garage",
+      "sensitivity": "high",
+      "polygon": [[65, 10], [92, 10], [92, 35], [65, 35]],
+      "aliases": ["garage", "vehicle bay", "service bay"]
+    },
+    "loading_dock": {
+      "label": "Loading Dock",
+      "sensitivity": "medium",
+      "polygon": [[60, 62], [92, 62], [92, 90], [60, 90]],
+      "aliases": ["loading dock", "loading_dock", "bay"]
+    },
+    "north_fence": {
+      "label": "North Fence",
+      "sensitivity": "high",
+      "polygon": [[10, 75], [48, 75], [48, 92], [10, 92]],
+      "aliases": ["north fence", "north_fence", "perimeter fence"]
+    }
+  }
+}

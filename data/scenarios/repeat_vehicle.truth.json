@@ -1,0 +1,34 @@
+{
+  "scenario": "repeat_vehicle",
+  "expected_entities": [
+    {
+      "id": "truck_blue_f150",
+      "type": "truck",
+      "attrs": {
+        "color": "blue",
+        "make": "Ford",
+        "model": "F150"
+      },
+      "visits": 2
+    }
+  ],
+  "expected_alerts": [
+    {
+      "rule_id": "REPEAT_VISIT",
+      "zone": "main_gate",
+      "min_severity": "INFO"
+    }
+  ],
+  "expected_non_alerts": [],
+  "queries": [
+    {
+      "q": "show all truck events",
+      "frame_ids": [
+        1,
+        2,
+        4,
+        5
+      ]
+    }
+  ]
+}

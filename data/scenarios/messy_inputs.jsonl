@@ -1,0 +1,5 @@
+{"frame_id":3,"ts":"2026-12-19T00:00:30+05:30","telemetry":null,"frame_text":"   "}
+{"frame_id":1,"ts":"2026-12-18T23:59:50+05:30","telemetry":{"zone":"main_gate","x":12.0,"y":10.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Reddish pickup F-150 idling near main gate."}
+{"frame_id":4,"ts":"2026-12-19T00:01:00+05:30","telemetry":{"zone":"garage","x":75.0,"y":20.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Blue truck leaving garage."}
+{"frame_id":1,"ts":"2026-12-18T23:59:50+05:30","telemetry":{"zone":"main_gate","x":12.0,"y":10.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Reddish pickup F-150 idling near main gate."}
+{"frame_id":2,"ts":"2026-12-19T00:00:10+05:30","telemetry":{"zone":"loading_dock","x":70.0,"y":74.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"White lorry parked at loading dock; person in high-vis vest standing nearby."}

@@ -1,0 +1,57 @@
+{
+  "scenario": "emergency",
+  "expected_entities": [
+    {
+      "id": "hazard_garage",
+      "type": "hazard",
+      "attrs": {},
+      "visits": 1
+    },
+    {
+      "id": "person_collapsed",
+      "type": "person",
+      "attrs": {},
+      "visits": 1
+    },
+    {
+      "id": "person_forced_gate",
+      "type": "person",
+      "attrs": {
+        "clothing": "dark hoodie"
+      },
+      "visits": 1
+    }
+  ],
+  "expected_alerts": [
+    {
+      "rule_id": "HAZARD",
+      "zone": "garage",
+      "min_severity": "CRITICAL"
+    },
+    {
+      "rule_id": "HAZARD",
+      "zone": "loading_dock",
+      "min_severity": "CRITICAL"
+    },
+    {
+      "rule_id": "HAZARD",
+      "zone": "main_gate",
+      "min_severity": "CRITICAL"
+    }
+  ],
+  "expected_non_alerts": [],
+  "queries": [
+    {
+      "q": "smoke fire garage",
+      "frame_ids": [
+        1
+      ]
+    },
+    {
+      "q": "main gate forced open",
+      "frame_ids": [
+        3
+      ]
+    }
+  ]
+}

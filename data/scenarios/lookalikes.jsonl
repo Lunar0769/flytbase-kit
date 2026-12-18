@@ -1,0 +1,4 @@
+{"frame_id":1,"ts":"2026-12-18T10:00:00+05:30","telemetry":{"zone":"main_gate","x":14.0,"y":12.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Blue Ford F150 entering main gate."}
+{"frame_id":2,"ts":"2026-12-18T10:04:00+05:30","telemetry":{"zone":"garage","x":78.0,"y":22.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Blue Ford Ranger parked near garage."}
+{"frame_id":3,"ts":"2026-12-18T11:10:00+05:30","telemetry":{"zone":"loading_dock","x":72.0,"y":74.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"White Mercedes Sprinter van plate VN-101 parked at loading dock."}
+{"frame_id":4,"ts":"2026-12-18T11:12:00+05:30","telemetry":{"zone":"main_gate","x":14.0,"y":12.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"White Ford Transit van plate VN-202 entering main gate."}

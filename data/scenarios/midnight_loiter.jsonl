@@ -1,0 +1,6 @@
+{"frame_id":1,"ts":"2026-12-18T23:58:00+05:30","telemetry":{"zone":"main_gate","x":14.0,"y":12.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Drone patrolling main gate; area clear."}
+{"frame_id":2,"ts":"2026-12-18T23:59:59+05:30","telemetry":{"zone":"main_gate","x":14.5,"y":11.5,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Person in dark hoodie walking up to main gate."}
+{"frame_id":3,"ts":"2026-12-19T00:00:30+05:30","telemetry":{"zone":"main_gate","x":14.2,"y":11.8,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Person in dark hoodie standing near main gate, pacing."}
+{"frame_id":4,"ts":"2026-12-19T00:01:00+05:30","telemetry":{"zone":"main_gate","x":14.2,"y":11.8,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Person in dark hoodie loitering at main gate."}
+{"frame_id":5,"ts":"2026-12-19T00:02:30+05:30","telemetry":{"zone":"main_gate","x":14.0,"y":12.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Person in dark hoodie still standing at main gate."}
+{"frame_id":6,"ts":"2026-12-19T00:04:00+05:30","telemetry":{"zone":"main_gate","x":14.0,"y":12.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Main gate now clear; person departed."}

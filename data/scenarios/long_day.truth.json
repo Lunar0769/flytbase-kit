@@ -1,0 +1,78 @@
+{
+  "scenario": "long_day",
+  "expected_entities": [
+    {
+      "id": "car_silver_civic",
+      "type": "car",
+      "attrs": {
+        "color": "silver",
+        "make": "Honda",
+        "model": "Civic"
+      },
+      "visits": 1
+    },
+    {
+      "id": "truck_blue_f150",
+      "type": "truck",
+      "attrs": {
+        "color": "blue",
+        "make": "Ford",
+        "model": "F150"
+      },
+      "visits": 2
+    },
+    {
+      "id": "van_white_101",
+      "type": "van",
+      "attrs": {
+        "color": "white",
+        "make": "Mercedes",
+        "model": "Sprinter",
+        "plate": "VN-101"
+      },
+      "visits": 1
+    },
+    {
+      "id": "person_delivery",
+      "type": "person",
+      "attrs": {
+        "clothing": "delivery uniform"
+      },
+      "visits": 1
+    },
+    {
+      "id": "truck_red_lorry",
+      "type": "truck",
+      "attrs": {
+        "color": "red"
+      },
+      "visits": 1
+    },
+    {
+      "id": "person_hoodie",
+      "type": "person",
+      "attrs": {
+        "clothing": "dark hoodie"
+      },
+      "visits": 1
+    }
+  ],
+  "expected_alerts": [
+    {
+      "rule_id": "LOITER",
+      "zone": "main_gate",
+      "min_severity": "HIGH"
+    }
+  ],
+  "expected_non_alerts": [],
+  "queries": [
+    {
+      "q": "show all truck events",
+      "frame_ids": [
+        361,
+        752,
+        901
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scenario": "noon_loiter_benign",
+  "expected_entities": [
+    {
+      "id": "person_delivery_noon",
+      "type": "person",
+      "attrs": {
+        "clothing": "delivery uniform"
+      },
+      "visits": 1
+    }
+  ],
+  "expected_alerts": [],
+  "expected_non_alerts": [
+    {
+      "rule_id": "LOITER",
+      "zone": "main_gate",
+      "forbidden_min_severity": "HIGH"
+    }
+  ],
+  "queries": [
+    {
+      "q": "delivery uniform at noon",
+      "frame_ids": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

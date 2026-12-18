@@ -1,0 +1,44 @@
+{
+  "scenario": "sensor_conflict",
+  "expected_entities": [
+    {
+      "id": "truck_blue_f150",
+      "type": "truck",
+      "attrs": {
+        "color": "blue",
+        "make": "Ford",
+        "model": "F150"
+      },
+      "visits": 1
+    },
+    {
+      "id": "person_hivis",
+      "type": "person",
+      "attrs": {
+        "clothing": "high-vis vest"
+      },
+      "visits": 1
+    }
+  ],
+  "expected_alerts": [
+    {
+      "rule_id": "SENSOR_CONFLICT",
+      "zone": "garage",
+      "min_severity": "MEDIUM"
+    },
+    {
+      "rule_id": "SENSOR_CONFLICT",
+      "zone": "main_gate",
+      "min_severity": "MEDIUM"
+    }
+  ],
+  "expected_non_alerts": [],
+  "queries": [
+    {
+      "q": "show all truck events",
+      "frame_ids": [
+        1
+      ]
+    }
+  ]
+}

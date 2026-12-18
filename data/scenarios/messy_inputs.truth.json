@@ -1,0 +1,50 @@
+{
+  "scenario": "messy_inputs",
+  "expected_entities": [
+    {
+      "id": "truck_red_f150",
+      "type": "truck",
+      "attrs": {
+        "color": "red",
+        "model": "F150"
+      },
+      "visits": 1
+    },
+    {
+      "id": "truck_white_lorry",
+      "type": "truck",
+      "attrs": {
+        "color": "white"
+      },
+      "visits": 1
+    },
+    {
+      "id": "person_hivis",
+      "type": "person",
+      "attrs": {
+        "clothing": "high-vis vest"
+      },
+      "visits": 1
+    },
+    {
+      "id": "truck_blue",
+      "type": "truck",
+      "attrs": {
+        "color": "blue"
+      },
+      "visits": 1
+    }
+  ],
+  "expected_alerts": [],
+  "expected_non_alerts": [],
+  "queries": [
+    {
+      "q": "show all truck events",
+      "frame_ids": [
+        1,
+        2,
+        4
+      ]
+    }
+  ]
+}

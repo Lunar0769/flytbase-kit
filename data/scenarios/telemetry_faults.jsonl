@@ -1,0 +1,5 @@
+{"frame_id":1,"ts":"2026-12-18T14:00:00+05:30","telemetry":{"zone":"north_fence","x":25.0,"y":82.0,"alt_m":32.0,"battery_pct":18,"gps_ok":true,"docked":false},"frame_text":"Routine patrol along north fence."}
+{"frame_id":2,"ts":"2026-12-18T14:01:00+05:30","telemetry":{"zone":"north_fence","x":26.0,"y":82.0,"alt_m":32.0,"battery_pct":17,"gps_ok":false,"docked":false},"frame_text":"Drone hovering near north fence."}
+{"frame_id":3,"ts":"2026-12-18T14:02:00+05:30","telemetry":{"zone":"garage","x":78.0,"y":22.0,"alt_m":72.0,"battery_pct":16,"gps_ok":true,"docked":false},"frame_text":"Patrol over garage."}
+{"frame_id":4,"ts":"2026-12-18T14:03:00+05:30","telemetry":null,"frame_text":"Camera view over garage clear."}
+{"frame_id":5,"ts":"2026-12-18T14:06:00+05:30","telemetry":{"zone":"dock","x":50.0,"y":50.0,"alt_m":0.0,"battery_pct":24,"gps_ok":true,"docked":true},"frame_text":"Drone docked on charging pad."}

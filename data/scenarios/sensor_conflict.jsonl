@@ -1,0 +1,2 @@
+{"frame_id":1,"ts":"2026-12-18T13:10:00+05:30","telemetry":{"zone":"garage","x":78.0,"y":22.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Blue Ford F150 parked at main gate."}
+{"frame_id":2,"ts":"2026-12-18T13:12:00+05:30","telemetry":{"zone":"main_gate","x":14.0,"y":12.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Person in high-vis vest walking near north fence."}

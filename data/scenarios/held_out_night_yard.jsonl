@@ -1,0 +1,7 @@
+{"frame_id":1,"ts":"2026-12-18T11:00:00+05:30","telemetry":{"zone":"loading_dock","x":72.0,"y":74.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Person in delivery uniform standing near loading dock."}
+{"frame_id":2,"ts":"2026-12-18T11:02:00+05:30","telemetry":{"zone":"loading_dock","x":72.0,"y":74.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Person in delivery uniform loitering by loading dock."}
+{"frame_id":3,"ts":"2026-12-18T13:15:00+05:30","telemetry":{"zone":"main_gate","x":14.0,"y":12.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Black Toyota Hilux pickup entering main gate."}
+{"frame_id":4,"ts":"2026-12-18T17:45:00+05:30","telemetry":{"zone":"garage","x":78.0,"y":22.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Black Toyota Hilux pickup parked at garage."}
+{"frame_id":5,"ts":"2026-12-19T00:40:00+05:30","telemetry":{"zone":"north_fence","x":28.0,"y":84.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Person in jacket crouching near north fence."}
+{"frame_id":6,"ts":"2026-12-19T00:41:30+05:30","telemetry":{"zone":"north_fence","x":28.0,"y":84.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Person in jacket loitering along north fence."}
+{"frame_id":7,"ts":"2026-12-19T00:42:00+05:30","telemetry":{"zone":"north_fence","x":28.0,"y":84.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"North fence now clear; intruder departed."}

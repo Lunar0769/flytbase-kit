@@ -1,0 +1,3 @@
+{"frame_id":1,"ts":"2026-12-18T16:20:00+05:30","telemetry":{"zone":"garage","x":78.0,"y":22.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Heavy smoke and fire near garage bay."}
+{"frame_id":2,"ts":"2026-12-18T16:25:00+05:30","telemetry":{"zone":"loading_dock","x":72.0,"y":74.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Worker collapsed motionless on ground at loading dock."}
+{"frame_id":3,"ts":"2026-12-19T01:15:00+05:30","telemetry":{"zone":"main_gate","x":14.0,"y":12.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Main gate forced open at night; person in dark hoodie entering."}

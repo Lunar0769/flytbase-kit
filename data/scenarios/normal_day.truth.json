@@ -1,0 +1,64 @@
+{
+  "scenario": "normal_day",
+  "expected_entities": [
+    {
+      "id": "car_silver_civic",
+      "type": "car",
+      "attrs": {
+        "color": "silver",
+        "make": "Honda",
+        "model": "Civic"
+      },
+      "visits": 1
+    },
+    {
+      "id": "van_white_sprinter",
+      "type": "van",
+      "attrs": {
+        "color": "white",
+        "make": "Mercedes",
+        "model": "Sprinter"
+      },
+      "visits": 1
+    },
+    {
+      "id": "person_delivery_1",
+      "type": "person",
+      "attrs": {
+        "clothing": "delivery uniform"
+      },
+      "visits": 1
+    },
+    {
+      "id": "truck_blue_f150",
+      "type": "truck",
+      "attrs": {
+        "color": "blue",
+        "make": "Ford",
+        "model": "F150"
+      },
+      "visits": 1
+    }
+  ],
+  "expected_alerts": [],
+  "expected_non_alerts": [
+    {
+      "rule_id": "LOITER",
+      "zone": "loading_dock"
+    }
+  ],
+  "queries": [
+    {
+      "q": "show all truck events",
+      "frame_ids": [
+        5
+      ]
+    },
+    {
+      "q": "main gate morning",
+      "frame_ids": [
+        2
+      ]
+    }
+  ]
+}

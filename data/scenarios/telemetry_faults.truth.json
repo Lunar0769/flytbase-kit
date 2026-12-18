@@ -1,0 +1,36 @@
+{
+  "scenario": "telemetry_faults",
+  "expected_entities": [],
+  "expected_alerts": [
+    {
+      "rule_id": "BATTERY_LOW",
+      "zone": "north_fence",
+      "min_severity": "HIGH"
+    },
+    {
+      "rule_id": "GPS_LOSS",
+      "zone": "north_fence",
+      "min_severity": "HIGH"
+    },
+    {
+      "rule_id": "ALTITUDE_BREACH",
+      "zone": "garage",
+      "min_severity": "MEDIUM"
+    },
+    {
+      "rule_id": "TELEMETRY_GAP",
+      "zone": "unknown",
+      "min_severity": "MEDIUM"
+    }
+  ],
+  "expected_non_alerts": [],
+  "queries": [
+    {
+      "q": "north fence patrol",
+      "frame_ids": [
+        1,
+        2
+      ]
+    }
+  ]
+}

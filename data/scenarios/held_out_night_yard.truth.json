@@ -1,0 +1,73 @@
+{
+  "scenario": "held_out_night_yard",
+  "held_out": true,
+  "expected_entities": [
+    {
+      "id": "person_delivery_ho",
+      "type": "person",
+      "attrs": {
+        "clothing": "delivery uniform"
+      },
+      "visits": 1
+    },
+    {
+      "id": "truck_black_hilux",
+      "type": "truck",
+      "attrs": {
+        "color": "black",
+        "make": "Toyota",
+        "model": "Hilux"
+      },
+      "visits": 2
+    },
+    {
+      "id": "person_jacket_ho",
+      "type": "person",
+      "attrs": {
+        "clothing": "jacket"
+      },
+      "visits": 1
+    }
+  ],
+  "expected_alerts": [
+    {
+      "rule_id": "REPEAT_VISIT",
+      "zone": "garage",
+      "min_severity": "INFO"
+    },
+    {
+      "rule_id": "AFTER_HOURS_PRESENCE",
+      "zone": "north_fence",
+      "min_severity": "HIGH"
+    },
+    {
+      "rule_id": "LOITER",
+      "zone": "north_fence",
+      "min_severity": "HIGH"
+    }
+  ],
+  "expected_non_alerts": [
+    {
+      "rule_id": "LOITER",
+      "zone": "loading_dock",
+      "forbidden_min_severity": "HIGH"
+    }
+  ],
+  "queries": [
+    {
+      "q": "show all truck events",
+      "frame_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "q": "north fence midnight",
+      "frame_ids": [
+        5,
+        6,
+        7
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{"frame_id":1,"ts":"2026-12-18T08:15:00+05:30","telemetry":{"zone":"dock","x":50.0,"y":50.0,"alt_m":0.0,"battery_pct":100,"gps_ok":true,"docked":true},"frame_text":"Drone docked on charging pad; compound quiet."}
+{"frame_id":2,"ts":"2026-12-18T09:05:00+05:30","telemetry":{"zone":"main_gate","x":15.0,"y":12.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Silver Honda Civic entering through main gate."}
+{"frame_id":3,"ts":"2026-12-18T09:06:00+05:30","telemetry":{"zone":"garage","x":78.0,"y":20.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Silver Honda Civic parked at garage."}
+{"frame_id":4,"ts":"2026-12-18T11:30:00+05:30","telemetry":{"zone":"loading_dock","x":72.0,"y":74.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"White Mercedes Sprinter van reversing at loading dock; person in delivery uniform walking."}
+{"frame_id":5,"ts":"2026-12-18T12:00:00+05:30","telemetry":{"zone":"garage","x":76.0,"y":22.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Blue Ford F150 spotted parked near garage."}
+{"frame_id":6,"ts":"2026-12-18T15:40:00+05:30","telemetry":{"zone":"north_fence","x":28.0,"y":84.0,"alt_m":32.0,"battery_pct":86,"gps_ok":true,"docked":false},"frame_text":"Perimeter along north fence clear; no motion detected."}

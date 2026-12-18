@@ -1,0 +1,65 @@
+{
+  "scenario": "lookalikes",
+  "expected_entities": [
+    {
+      "id": "truck_blue_f150",
+      "type": "truck",
+      "attrs": {
+        "color": "blue",
+        "make": "Ford",
+        "model": "F150"
+      },
+      "visits": 1
+    },
+    {
+      "id": "truck_blue_ranger",
+      "type": "truck",
+      "attrs": {
+        "color": "blue",
+        "make": "Ford",
+        "model": "Ranger"
+      },
+      "visits": 1
+    },
+    {
+      "id": "van_white_101",
+      "type": "van",
+      "attrs": {
+        "color": "white",
+        "make": "Mercedes",
+        "model": "Sprinter",
+        "plate": "VN-101"
+      },
+      "visits": 1
+    },
+    {
+      "id": "van_white_202",
+      "type": "van",
+      "attrs": {
+        "color": "white",
+        "make": "Ford",
+        "model": "Transit",
+        "plate": "VN-202"
+      },
+      "visits": 1
+    }
+  ],
+  "expected_alerts": [],
+  "expected_non_alerts": [],
+  "queries": [
+    {
+      "q": "show all truck events",
+      "frame_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "q": "white van",
+      "frame_ids": [
+        3,
+        4
+      ]
+    }
+  ]
+}
